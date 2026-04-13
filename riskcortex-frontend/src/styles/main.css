@@ -1,0 +1,67 @@
+/* =========================
+   🎯 RiskCortex Theme
+========================= */
+
+/* Color Variables */
+:root {
+  --primary: #427ef6;        /* Plum */
+  --accent: #4fb49a;         /* Mint Green */
+  --warning: #eab308;        /* Amber */
+  --danger: #e11d48;         /* Pink/Red */
+  --info: #6bb6c1;           /* Light Cyan */
+
+  --bg-main: #ffffff;
+  --bg-light: #f8fafc;
+
+  --text-main: #1e293b;
+  --text-light: #64748b;
+
+  --border: #e2e8f0;
+}
+
+/* Global Reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+/* Utility Classes */
+.container-custom {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+  background-color: #593b52;
+}
+
+/* Section spacing */
+.section {
+  padding: 80px 0;
+}
+
+/* Cards */
+.card-custom {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+.card-custom:hover {
+  transform: translateY(-5px);
+}
